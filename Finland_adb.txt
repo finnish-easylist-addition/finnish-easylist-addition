@@ -1273,4 +1273,7 @@ bittimittari.fi,kyberturvallisuuskeskus.fi,saavutettavuusvaatimukset.fi,traficom
 ! Site issue, layout shifting
 golfpiste.com##html { scrollbar-gutter: stable !important; scrollbar-width: thin !important; }
 
+! Ruutu fix video playback: allow FreeWheel AdManager
+@@||mssl.fwmrm.net/libs/adm/*/AdManager.js$script,domain=www.ruutu.fi
+
 ! -----UNBREAK END-----
