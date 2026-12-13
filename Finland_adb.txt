@@ -904,6 +904,7 @@ totalvene.fi##.videoparaati
 totalvene.fi#?#.banner-group-header:has-text(Mainos)
 traktorpool.fi##.billboard
 treykalenteri.fi##.promotion-image
+ts.fi##.ga-dynaaminen-ticker:has(.tsv3-c-ts-rightnow__ad)
 ts.fi##.tsv3-c-common-forum-threadviewer__messages__item:has(.smartad)
 ts.fi##.tsv3-c-common-twocolumnslayout:has(div[class*=element--nativead])
 ts.fi##.tsv3-c-common-twocolumnslayout__row__right:has(.noad-hideaction-self):not(:has(.tsv3-c-ts-newstip)):not(:has(.tsv3-c-common-forum-threadlist))
