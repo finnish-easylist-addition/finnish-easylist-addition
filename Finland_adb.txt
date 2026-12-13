@@ -2,7 +2,7 @@
 ! Title: Adblock List for Finland
 ! Description: Finnish adblock list
 ! Expires: 4 days
-! Last modified: Sun, 22 Nov 2026 18:40:10 +0200
+! Last modified: Sun, 13 Dec 2026 19:36:51 +0200
 ! Homepage: https://github.com/finnish-easylist-addition/finnish-easylist-addition
 ! License: https://unlicense.org/
 ! Raportoi mainoksenestoon liittyvistä ongelmista tai estämättömistä mainoksista täällä / Please report adblocking related issues or unblocked ads at:
@@ -793,6 +793,7 @@ seura.fi##.wp-block-column:has(> [id|="dfp__native-card"])
 seura.fi##li:has(> [id|="dfp__native-card"])
 seura.fi#?#section[class=entry-body] > p:has-text(/^\xA0$/)
 seurakuntalainen.fi##.valu-large-ad
+seurakuntalainen.fi##.valu-medium-ad
 seutumajakka.fi##.section--full-size-ad-carousel
 sevendays.vasabladet.fi##.AutomaticDfpWidget
 sevendays.vasabladet.fi##.DfpWidget
