@@ -2,7 +2,7 @@
 ! Title: Adblock List for Finland
 ! Description: Finnish adblock list
 ! Expires: 4 days
-! Last modified: Sun, 13 Dec 2026 19:48:26 +0200
+! Last modified: Sun, 13 Dec 2026 19:58:01 +0200
 ! Homepage: https://github.com/finnish-easylist-addition/finnish-easylist-addition
 ! License: https://unlicense.org/
 ! Raportoi mainoksenestoon liittyvistä ongelmista tai estämättömistä mainoksista täällä / Please report adblocking related issues or unblocked ads at:
@@ -1029,12 +1029,6 @@ yrittajat.fi##div[class$=kaupallinen-yhteistyo]
 /neoproxy.dll$domain=pkank.fi|sv24.fi|ulvilanseutu.fi|uutisrauma.fi
 /pop_media_*_fi_inarticle$script,domain=episodi.fi|rumba.fi|tilt.fi
 /prerolls/*.mp4$domain=gamereactor.fi
-! /telsu\.fi\/(?![^>]*\.\w{3}$).+/$image,domain=telsu.fi
-! /telsu\.fi\/(?![^>].*\.(jpg|png|svg|ico)$).+/$image,domain=telsu.fi
-! /telsu\.fi\/[\w!.,:;\-*%åäö${@€|]{20,}$/$image,domain=telsu.fi
-! /telsu\.fi\/[\w?-]+$/$xmlhttprequest,~third-party,domain=telsu.fi
-! /telsu\.fi\/img\/(?!cloudcity|mindmax|navibg|prg|tvohjelmat)/$image,domain=telsu.fi
-! /telsu\.fi\/s\/[\w\d]{30,40}$/$image,domain=telsu.fi
 /wp-content/uploads/*/HymyAlibi*_300x300_$image,domain=alibi.fi|hymy.fi
 /wp-content/uploads/pum/*$domain=futisfani.com|kiekkofani.com|penkkiurheilu.com|uutisankka.com
 _300x300_*.mp4$media,domain=futisfani.com|kiekkofani.com|penkkiurheilu.com|uutisankka.com
