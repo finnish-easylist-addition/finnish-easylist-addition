@@ -389,6 +389,7 @@ historianet.fi,tieku.fi##.banner-aside[style*="mainos"]
 historianet.fi,tieku.fi##.bp-ads
 historianet.fi,tieku.fi##.default-banner-size
 hs.fi##.aldente-wrapper
+hs.fi##.bg-nof-background-content-elevated:has(a[href^="/tilaus/hs-digi-nayte"])
 hs.fi##[id^=aldente-mobi]
 hs.fi##a.block[href*="/mainos"]
 hs.fi##div[class*=ad-container]
