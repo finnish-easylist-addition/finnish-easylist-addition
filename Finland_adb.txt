@@ -1070,6 +1070,7 @@ _300x300_*.mp4$media,domain=futisfani.com|kiekkofani.com|penkkiurheilu.com|uutis
 ||hifimaailma.fi/neodirect/static/*/karuselli$image
 ||hintaopas.fi^$third-party
 ||hintaseuranta.fi/*/tripsteri_boxes/$subdocument
+||hintaseuranta.fi/data/deals/banner$xmlhttprequest
 ||honestpartners.com^$third-party
 ||huuto.net/data/house-ads$xmlhttprequest,domain=huuto.net
 ||hymy.fi/wp-content/uploads/2018/03/HY_sivupalkin_myyntiviesti2.jpg$image
