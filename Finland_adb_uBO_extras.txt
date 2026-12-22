@@ -31,7 +31,7 @@ ylojarvenuutiset.fi##^.omamainos-responsive
 
 ||adservice.google.com/adsid/integrator.js$xhr,redirect=noop.txt,domain=telsu.fi
 ||doubleclick.net^$xmlhttprequest,redirect=nooptext,domain=puhekupla.com
-||v.fwmrm.net/ad/g/1$removeparam=caid
+||v.fwmrm.net/ad/g/1$script,removeparam=caid
 
 ! -----NETWORK FILTERS END-----
 
