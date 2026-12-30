@@ -1179,6 +1179,7 @@ murha.info#@#.adsbygoogle
 ||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi^$media,rewrite=abp-resource:blank-mp3,domain=ruutu.fi|supla.fi
 ||pubads.g.doubleclick.net/gampad/ads?*sanavelho*$xmlhttprequest,domain=imasdk.googleapis.com,rewrite=abp-resource:blank-js
 ||sanoma-prod.integration-x.com^$media,rewrite=abp-resource:blank-mp3,domain=ruutu.fi
+||telsu.fi/mainos/t.gif$xmlhttprequest,rewrite=abp-resource:blank-js,domain=telsu.fi
 
 !#if env_mobile
 kotiliesi.fi##.article-card-grid li:has(div[id^=dfp__])
